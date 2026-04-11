@@ -38,14 +38,13 @@ This project is a Python-based expense tracking and analysis system that stores 
 
 ### Total Spending & Category Analysis
 
-![Output](images/output.png)
+![output](images/image.png)
 
 ---
 
 ## 📷 Visualization
 
 ### Expenses by Category
-![output](images/image.png)
 ![Chart](images/chart.png)
 
 ---
